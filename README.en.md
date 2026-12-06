@@ -15,7 +15,7 @@
   <br><br>
 
   <p align="center">
-    <b>B.S. in Information Systems (7th Semester)</b> &nbsp;•&nbsp; <code>UFCI-MG / formerly CEFET-MG</code>
+    🎓 <b>B.S. in Information Systems (7th Semester)</b> &nbsp;•&nbsp; <code>UFCI-MG / formerly CEFET-MG</code>
   </p>
 
   <p align="center">
@@ -34,16 +34,16 @@
 
 ---
 
-### About Me & Academic Highlights
+### 📌 About Me & Academic Highlights
 
-- **Education:** 7th-semester B.S. in Information Systems student at **UFCI-MG / formerly CEFET-MG (Varginha Campus, Brazil)**.
-- **Teaching & Outreach:** Volunteer **Python** instructor for middle and high school students in the *Trilhando o Caminho do Código* university outreach program, leading hands-on lessons, mentoring, and application development with **Flet (Flutter in Python)**.
-- **Full Stack & Mobile Development:** Experience building front-end, back-end, and mobile applications using **Python**, **TypeScript**, **React Native**, **HTML/CSS**, and relational databases (**PostgreSQL**, **SQL**, **SQLite**), pairing clean architecture with UI design in **Figma**.
-- **Current Focus:** Full Stack Software Engineering, **Data Analysis & BI** (Python, R, SQL, Power BI, and Excel), and **Cloud** infrastructure.
+- 🎓 **Education:** 7th-semester B.S. in Information Systems student at **UFCI-MG / formerly CEFET-MG (Varginha Campus, Brazil)**.
+- 📚 **Teaching & Outreach:** Volunteer **Python** instructor for middle and high school students in the *Trilhando o Caminho do Código* university outreach program, leading hands-on lessons, mentoring, and application development with **Flet (Flutter in Python)**.
+- 💻 **Full Stack & Mobile Development:** Experience building front-end, back-end, and mobile applications using **Python**, **TypeScript**, **React Native**, **HTML/CSS**, and relational databases (**PostgreSQL**, **SQL**, **SQLite**), pairing clean architecture with UI design in **Figma**.
+- 📊 **Current Focus:** Full Stack Software Engineering, **Data Analysis & BI** (Python, R, SQL, Power BI, and Excel), and **Cloud** infrastructure.
 
 ---
 
-### Tech Stack & Tools
+### ⚙️ Tech Stack & Tools
 
 <div align="center">
 
@@ -68,12 +68,12 @@
 
 ---
 
-### Featured Projects
+### 💻 Featured Projects
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Trilhando o Caminho do Código</h3>
+      <h3 align="center">🐍 Trilhando o Caminho do Código</h3>
       <p align="justify">
         University outreach initiative at <b>UFCI-MG / CEFET-MG</b> introducing middle and high school students to programming logic and <b>Python</b>. Encompasses hands-on lessons, direct student mentoring, application development using <b>Flet (Flutter in Python)</b>, and the program's companion web portal.
       </p>
@@ -88,7 +88,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">RotaSync</h3>
+      <h3 align="center">🧭 RotaSync</h3>
       <p align="justify">
         Mobile logistics and smart delivery routing app built with <b>React Native (Expo + TypeScript)</b>. Integrates interactive maps and optimized stop ordering via <b>OpenStreetMap & OSRM</b>, receipt photo capture, and one-tap turn-by-turn navigation in Google Maps or Waze.
       </p>
@@ -105,7 +105,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Finance App</h3>
+      <h3 align="center">💳 Finance App</h3>
       <p align="justify">
         Mobile finance management application built with <b>React Native</b> and local <b>SQLite</b> persistence using an <b>offline-first</b> architecture. Features income and expense tracking, savings goals, recurring transactions, and a dark-mode UI designed for fast everyday use.
       </p>
@@ -120,7 +120,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">Chácara Recanto da Areia</h3>
+      <h3 align="center">🌐 Recanto da Areia Retreat</h3>
       <p align="justify">
         Commercial showcase website built for a private leisure retreat and events venue. Designed with a mobile-first responsive layout, curated photo gallery of the spaces, and direct booking inquiry channels.
       </p>
@@ -131,7 +131,7 @@
         <img src="https://img.shields.io/badge/Web_Design-9333EA?style=flat-square&logoColor=white"/>
       </p>
       <p align="center">
-        <a href="https://github.com/Victorzanaroli/Recanto-da-Areia-Website-Retreat-" target="_blank"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Chácara Recanto da Areia Repository"/></a>
+        <a href="https://github.com/Victorzanaroli/Recanto-da-Areia-Website-Retreat-" target="_blank"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Recanto da Areia Retreat Repository"/></a>
       </p>
     </td>
   </tr>
@@ -139,7 +139,7 @@
 
 ---
 
-### GitHub Stats
+### 📈 GitHub Stats
 
 <div align="center">
   <img height="165em" src="https://streak-stats.demolab.com?user=Victorzanaroli&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -149,5 +149,5 @@
 ---
 
 <div align="center">
-  <sub>Open to <b>Full Stack Development / Data Analysis / Information Systems Internship</b> opportunities in Varginha-MG, Brazil (or remote).</sub>
+  <sub>💼 Open to <b>Full Stack Development / Data Analysis / Information Systems Internship</b> opportunities in Varginha-MG, Brazil (or remote).</sub>
 </div>
