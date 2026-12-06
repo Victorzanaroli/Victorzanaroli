@@ -9,7 +9,7 @@
   <h1>Victor Couto Zanaroli</h1>
 
   <a href="https://github.com/Victorzanaroli">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%26+Data+Analysis;Python+%7C+TypeScript+%7C+React+Native+%7C+SQL;PostgreSQL+%7C+R+%7C+Power+BI+%7C+Cloud;Information+Systems+%40+UFCI-MG+(CEFET-MG)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%7C+Python+%26+AI;Data+Analyst+%7C+BI+%26+SQL;React+Native+%7C+TypeScript+%7C+PostgreSQL;Information+Systems+%40+UFCI-MG+(CEFET-MG)" alt="Typing SVG" />
   </a>
 
   <br><br>
@@ -19,9 +19,9 @@
   </p>
 
   <p align="center">
-    Building end-to-end software and turning data into actionable insights — combining<br>
-    <b>Full Stack & Mobile</b> development (<code>Python</code>, <code>TypeScript</code>, <code>React Native</code>, and <code>SQL</code>)<br>
-    with <b>Data Analysis & BI</b> solutions focused on performance, databases, and clean UI design.
+    Building end-to-end software solutions and turning data into actionable insights — combining<br>
+    <b>Full Stack, Python & AI</b> development, <b>Data Analysis & BI</b>, and hands-on <b>Logistics</b><br>
+    operations experience with a focus on performance, architecture, and clean UI design.
   </p>
 
   <br>
@@ -34,12 +34,13 @@
 
 ---
 
-### 📌 About Me & Academic Highlights
+### 📌 About Me, Experience & Highlights
 
 - 🎓 **Education:** 7th-semester B.S. in Information Systems student at **UFCI-MG / formerly CEFET-MG (Varginha Campus, Brazil)**.
+- 💼 **Professional Experience:** Logistics operations experience at **CEVA Logistics**, bridging process control and operational insight with software engineering and data analysis.
 - 📚 **Teaching & Outreach:** Volunteer **Python** instructor for middle and high school students in the *Trilhando o Caminho do Código* university outreach program, leading hands-on lessons, mentoring, and application development with **Flet (Flutter in Python)**.
-- 💻 **Full Stack & Mobile Development:** Experience building front-end, back-end, and mobile applications using **Python**, **TypeScript**, **React Native**, **HTML/CSS**, and relational databases (**PostgreSQL**, **SQL**, **SQLite**), pairing clean architecture with UI design in **Figma**.
-- 📊 **Current Focus:** Full Stack Software Engineering, **Data Analysis & BI** (Python, R, SQL, Power BI, and Excel), and **Cloud** infrastructure.
+- 💻 **Software & Full Stack Development:** Building web, back-end, and mobile applications using **Python**, **TypeScript**, **React Native**, **HTML/CSS**, and relational databases (**PostgreSQL**, **SQL**, **SQLite**), pairing clean architecture with UI design in **Figma**.
+- 🤖 **Python, Data & AI Workflows:** **Python & AI** development using structured **AI agents and workflows** across the software lifecycle, alongside **Data Analysis & BI** (Python, R, SQL, Power BI, and Excel) and **Cloud** infrastructure.
 
 ---
 
@@ -52,7 +53,7 @@
     <img src="https://skillicons.dev/icons?i=py,ts,react,flutter,html,css,c,r,postgres,sqlite,firebase,gcp,aws,figma,git,github&perline=8" alt="Tech Stack Icons" />
   </p>
 
-  #### Programming, Data & Databases
+  #### Programming, Data, Databases & AI
   <p>
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
     <img src="https://img.shields.io/badge/Flet_(Flutter)-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flet Flutter" />
@@ -61,6 +62,7 @@
     <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
     <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
     <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Microsoft Excel" />
+    <img src="https://img.shields.io/badge/AI-Workflows_%26_Agents-0F172A?style=for-the-badge&labelColor=9333EA" alt="AI Workflows and Agents" />
     <img src="https://img.shields.io/badge/Offline--First-0F172A?style=for-the-badge&logo=sqlite&logoColor=A855F7" alt="Offline-First" />
   </p>
 
@@ -149,5 +151,5 @@
 ---
 
 <div align="center">
-  <sub>💼 Open to <b>Full Stack Development / Data Analysis / Information Systems Internship</b> opportunities in Varginha-MG, Brazil (or remote).</sub>
+  <sub>💼 Open to <b>Software Development / Python & AI / Data Analysis / Information Systems Internship</b> opportunities in Varginha-MG, Brazil (or remote).</sub>
 </div>
