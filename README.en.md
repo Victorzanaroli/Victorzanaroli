@@ -1,6 +1,6 @@
 <div align="right">
   <a href="./README.md">
-    <img src="https://img.shields.io/badge/🇧🇷_Ler_em_Portugu%C3%AAs-0F172A?style=for-the-badge&logoColor=white" alt="Ler em Português" />
+    <img src="https://img.shields.io/badge/PT--BR-Ler_em_Portugu%C3%AAs-0F172A?style=for-the-badge&labelColor=9333EA" alt="Ler em Português" />
   </a>
 </div>
 
@@ -15,7 +15,7 @@
   <br><br>
 
   <p align="center">
-    🎓 <b>B.S. in Information Systems (7th Semester)</b> • <code>UFCI-MG / formerly CEFET-MG</code>
+    <b>B.S. in Information Systems (7th Semester)</b> &nbsp;•&nbsp; <code>UFCI-MG / formerly CEFET-MG</code>
   </p>
 
   <p align="center">
@@ -34,16 +34,16 @@
 
 ---
 
-### 🚀 About Me & Academic Highlights
+### About Me & Academic Highlights
 
-- 🎓 **Education:** 7th-semester B.S. in Information Systems student at **UFCI-MG / formerly CEFET-MG (Varginha Campus, Brazil)**.
-- 🎤 **Teaching & Outreach:** Volunteer **Python** instructor for middle and high school students in the *Trilhando o Caminho do Código* university outreach program, leading hands-on lessons, mentoring, and application development with **Flet (Flutter in Python)**.
-- 💻 **Full Stack & Mobile Development:** Experience building front-end, back-end, and mobile applications using **Python**, **TypeScript**, **React Native**, **HTML/CSS**, and relational databases (**PostgreSQL**, **SQL**, **SQLite**), pairing clean architecture with UI design in **Figma**.
-- 📊 **Current Focus:** Full Stack Software Engineering, **Data Analysis & BI** (Python, R, SQL, Power BI, and Excel), and **Cloud** infrastructure.
+- **Education:** 7th-semester B.S. in Information Systems student at **UFCI-MG / formerly CEFET-MG (Varginha Campus, Brazil)**.
+- **Teaching & Outreach:** Volunteer **Python** instructor for middle and high school students in the *Trilhando o Caminho do Código* university outreach program, leading hands-on lessons, mentoring, and application development with **Flet (Flutter in Python)**.
+- **Full Stack & Mobile Development:** Experience building front-end, back-end, and mobile applications using **Python**, **TypeScript**, **React Native**, **HTML/CSS**, and relational databases (**PostgreSQL**, **SQL**, **SQLite**), pairing clean architecture with UI design in **Figma**.
+- **Current Focus:** Full Stack Software Engineering, **Data Analysis & BI** (Python, R, SQL, Power BI, and Excel), and **Cloud** infrastructure.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 <div align="center">
 
@@ -68,12 +68,12 @@
 
 ---
 
-### 💻 Featured Projects
+### Featured Projects
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🐍 Trilhando o Caminho do Código</h3>
+      <h3 align="center">Trilhando o Caminho do Código</h3>
       <p align="justify">
         University outreach initiative at <b>UFCI-MG / CEFET-MG</b> introducing middle and high school students to programming logic and <b>Python</b>. Encompasses hands-on lessons, direct student mentoring, application development using <b>Flet (Flutter in Python)</b>, and the program's companion web portal.
       </p>
@@ -84,30 +84,13 @@
         <img src="https://img.shields.io/badge/Education-9333EA?style=flat-square&logoColor=white"/>
       </p>
       <p align="center">
-        <a href="https://trilhando.cefetvga.com.br" target="_blank"><img src="https://img.shields.io/badge/🌐_Live_Site-9333EA?style=for-the-badge&logoColor=white" alt="Trilhando Live Site"/></a>&nbsp;&nbsp;<a href="https://github.com/Victorzanaroli/FAPEMING-Project" target="_blank"><img src="https://img.shields.io/badge/📂_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Trilhando Repository"/></a>
+        <a href="https://trilhando.cefetvga.com.br" target="_blank"><img src="https://img.shields.io/badge/Live_Site-9333EA?style=for-the-badge&logo=vercel&logoColor=white" alt="Trilhando Live Site"/></a>&nbsp;&nbsp;<a href="https://github.com/Victorzanaroli/FAPEMIG-Project" target="_blank"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Trilhando Repository"/></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🌿 Chácara Recanto da Areia</h3>
+      <h3 align="center">RotaSync</h3>
       <p align="justify">
-        Commercial showcase website built for a private leisure retreat and events venue. Designed with a mobile-first responsive layout, curated photo gallery of the spaces, and direct booking inquiry channels.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Web_Design-9333EA?style=flat-square&logoColor=white"/>
-      </p>
-      <p align="center">
-        <a href="https://SEU-LINK-DO-SITE-CHACARA" target="_blank"><img src="https://img.shields.io/badge/🌐_Live_Site-9333EA?style=for-the-badge&logoColor=white" alt="Chácara Recanto da Areia Live Site"/></a>&nbsp;&nbsp;<a href="https://github.com/Victorzanaroli/SEU-REPO-CHACARA" target="_blank"><img src="https://img.shields.io/badge/📂_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Chácara Recanto da Areia Repository"/></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🚚 Divino Sabor Delivery</h3>
-      <p align="justify">
-        Mobile logistics and delivery routing app built with <b>React Native (Expo + TypeScript)</b>. Integrates interactive maps and route optimization via <b>OpenStreetMap & OSRM</b> to order stops efficiently, capture receipt photos, and launch turn-by-turn navigation in Google Maps or Waze.
+        Mobile logistics and smart delivery routing app built with <b>React Native (Expo + TypeScript)</b>. Integrates interactive maps and optimized stop ordering via <b>OpenStreetMap & OSRM</b>, receipt photo capture, and one-tap turn-by-turn navigation in Google Maps or Waze.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
@@ -116,11 +99,13 @@
         <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=black"/>
       </p>
       <p align="center">
-        <a href="https://github.com/Victorzanaroli/SEU-REPO-ENTREGAS" target="_blank"><img src="https://img.shields.io/badge/📂_View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Divino Sabor Delivery Repository"/></a>
+        <a href="https://github.com/Victorzanaroli/RotaSync" target="_blank"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="RotaSync Repository"/></a>
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3 align="center">💰 Finance App</h3>
+      <h3 align="center">Finance App</h3>
       <p align="justify">
         Mobile finance management application built with <b>React Native</b> and local <b>SQLite</b> persistence using an <b>offline-first</b> architecture. Features income and expense tracking, savings goals, recurring transactions, and a dark-mode UI designed for fast everyday use.
       </p>
@@ -131,7 +116,22 @@
         <img src="https://img.shields.io/badge/Offline--First-0F172A?style=flat-square&logoColor=A855F7"/>
       </p>
       <p align="center">
-        <a href="https://github.com/Victorzanaroli/SEU-REPO-FINANCAS" target="_blank"><img src="https://img.shields.io/badge/📂_View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Finance App Repository"/></a>
+        <a href="https://github.com/Victorzanaroli/Finance-Project" target="_blank"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Finance App Repository"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Chácara Recanto da Areia</h3>
+      <p align="justify">
+        Commercial showcase website built for a private leisure retreat and events venue. Designed with a mobile-first responsive layout, curated photo gallery of the spaces, and direct booking inquiry channels.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Web_Design-9333EA?style=flat-square&logoColor=white"/>
+      </p>
+      <p align="center">
+        <a href="https://github.com/Victorzanaroli/Recanto-da-Areia-Website-Retreat-" target="_blank"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Chácara Recanto da Areia Repository"/></a>
       </p>
     </td>
   </tr>
@@ -139,7 +139,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <div align="center">
   <img height="165em" src="https://streak-stats.demolab.com?user=Victorzanaroli&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -149,5 +149,5 @@
 ---
 
 <div align="center">
-  <sub>💼 Open to <b>Full Stack Development / Data Analysis / Information Systems Internship</b> opportunities in Varginha-MG, Brazil (or remote).</sub>
+  <sub>Open to <b>Full Stack Development / Data Analysis / Information Systems Internship</b> opportunities in Varginha-MG, Brazil (or remote).</sub>
 </div>
