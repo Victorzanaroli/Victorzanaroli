@@ -1,6 +1,6 @@
 <div align="right">
   <a href="./README.en.md">
-    <img src="https://img.shields.io/badge/🇺🇸_Read_in_English-0F172A?style=for-the-badge&logoColor=white" alt="Read in English" />
+    <img src="https://img.shields.io/badge/EN-Read_in_English-0F172A?style=for-the-badge&labelColor=9333EA" alt="Read in English" />
   </a>
 </div>
 
@@ -15,7 +15,7 @@
   <br><br>
 
   <p align="center">
-    🎓 <b>Sistemas de Informação (7º Período)</b> • <code>UFCI-MG / antigo CEFET-MG</code>
+    <b>Sistemas de Informação (7º Período)</b> &nbsp;•&nbsp; <code>UFCI-MG / antigo CEFET-MG</code>
   </p>
 
   <p align="center">
@@ -34,16 +34,16 @@
 
 ---
 
-### 🚀 Sobre Mim & Destaques Acadêmicos
+### Sobre Mim & Destaques Acadêmicos
 
-- 🎓 **Formação:** 7º Período de Bacharelado em Sistemas de Informação na **UFCI-MG / antigo CEFET-MG (Campus Varginha)**.
-- 🎤 **Ensino & Extensão:** Instrutor de **Python** para estudantes da educação básica no projeto de extensão *Trilhando o Caminho do Código*, atuando na preparação de aulas práticas, mentoria e desenvolvimento de aplicações em **Flet (Flutter com Python)**.
-- 💻 **Desenvolvimento Full Stack & Mobile:** Experiência no desenvolvimento front-end, back-end e mobile com **Python**, **TypeScript**, **React Native**, **HTML/CSS** e modelagem de bancos de dados (**PostgreSQL**, **SQL**, **SQLite**), sempre alinhando código limpo a um bom design no **Figma**.
-- 📊 **Foco Atual:** Engenharia de Software Full Stack, **Análise de Dados & BI** (Python, R, SQL, Power BI e Excel) e infraestrutura em **Nuvem**.
+- **Formação:** 7º Período de Bacharelado em Sistemas de Informação na **UFCI-MG / antigo CEFET-MG (Campus Varginha)**.
+- **Ensino & Extensão:** Instrutor de **Python** para estudantes da educação básica no projeto de extensão *Trilhando o Caminho do Código*, atuando na preparação de aulas práticas, mentoria e desenvolvimento de aplicações em **Flet (Flutter com Python)**.
+- **Desenvolvimento Full Stack & Mobile:** Experiência no desenvolvimento front-end, back-end e mobile com **Python**, **TypeScript**, **React Native**, **HTML/CSS** e modelagem de bancos de dados (**PostgreSQL**, **SQL**, **SQLite**), alinhando código limpo a um bom design no **Figma**.
+- **Foco Atual:** Engenharia de Software Full Stack, **Análise de Dados & BI** (Python, R, SQL, Power BI e Excel) e infraestrutura em **Nuvem**.
 
 ---
 
-### 🛠️ Stack Tecnológico & Ferramentas
+### Stack Tecnológico & Ferramentas
 
 <div align="center">
 
@@ -68,14 +68,14 @@
 
 ---
 
-### 💻 Projetos em Destaque
+### Projetos em Destaque
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🐍 Trilhando o Caminho do Código</h3>
+      <h3 align="center">Trilhando o Caminho do Código</h3>
       <p align="justify">
-        Projeto de extensão universitária na <b>UFCI-MG / CEFET-MG</b> focado na introdução à programação e lógica computacional com <b>Python</b> para estudantes da educação básica. Envolve preparação de aulas práticas, mentoria direta, desenvolvimento de aplicações em <b>Flet (Flutter com Python)</b> e o portal web do projeto.
+        Projeto de extensão universitária na <b>UFCI-MG / CEFET-MG</b> voltado à introdução à programação e lógica computacional com <b>Python</b> para estudantes da educação básica. Envolve preparação de aulas práticas, mentoria direta, desenvolvimento de aplicações em <b>Flet (Flutter com Python)</b> e o portal web do projeto.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -84,30 +84,13 @@
         <img src="https://img.shields.io/badge/Educa%C3%A7%C3%A3o-9333EA?style=flat-square&logoColor=white"/>
       </p>
       <p align="center">
-        <a href="https://trilhando.cefetvga.com.br" target="_blank"><img src="https://img.shields.io/badge/🌐_Ver_Site-9333EA?style=for-the-badge&logoColor=white" alt="Site Trilhando"/></a>&nbsp;&nbsp;<a href="https://github.com/Victorzanaroli/FAPEMING-Project" target="_blank"><img src="https://img.shields.io/badge/📂_Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Trilhando"/></a>
+        <a href="https://trilhando.cefetvga.com.br" target="_blank"><img src="https://img.shields.io/badge/Ver_Site-9333EA?style=for-the-badge&logo=vercel&logoColor=white" alt="Site Trilhando"/></a>&nbsp;&nbsp;<a href="https://github.com/Victorzanaroli/FAPEMIG-Project" target="_blank"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Trilhando"/></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🌿 Chácara Recanto da Areia</h3>
+      <h3 align="center">RotaSync</h3>
       <p align="justify">
-        Website comercial e portfólio digital desenvolvido para apresentação de um espaço de lazer e eventos. Projetado com foco em experiência do usuário, layout responsivo para dispositivos móveis, galeria visual de ambientes e canais diretos para contato e reservas.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Web_Design-9333EA?style=flat-square&logoColor=white"/>
-      </p>
-      <p align="center">
-        <a href="https://SEU-LINK-DO-SITE-CHACARA" target="_blank"><img src="https://img.shields.io/badge/🌐_Ver_Site-9333EA?style=for-the-badge&logoColor=white" alt="Site Chácara Recanto da Areia"/></a>&nbsp;&nbsp;<a href="https://github.com/Victorzanaroli/SEU-REPO-CHACARA" target="_blank"><img src="https://img.shields.io/badge/📂_Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Chácara Recanto da Areia"/></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🚚 Divino Sabor Entregas</h3>
-      <p align="justify">
-        Aplicativo mobile de logística e apoio operacional para entregas urbanas em <b>React Native (Expo + TypeScript)</b>. Integra mapas e roteirização inteligente via <b>OpenStreetMap & OSRM</b> para ordenação de paradas, captura fotográfica de comprovantes e abertura rápida no Google Maps ou Waze.
+        Aplicativo mobile de logística e roteirização inteligente para operações de entregas urbanas desenvolvido em <b>React Native (Expo + TypeScript)</b>. Integra mapas interativos e ordenação otimizada de paradas via <b>OpenStreetMap & OSRM</b>, captura fotográfica de comprovantes e abertura direta no Google Maps ou Waze.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
@@ -116,11 +99,13 @@
         <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=black"/>
       </p>
       <p align="center">
-        <a href="https://github.com/Victorzanaroli/SEU-REPO-ENTREGAS" target="_blank"><img src="https://img.shields.io/badge/📂_Acessar_Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Divino Sabor Entregas"/></a>
+        <a href="https://github.com/Victorzanaroli/RotaSync" target="_blank"><img src="https://img.shields.io/badge/Acessar_Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório RotaSync"/></a>
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3 align="center">💰 Aplicativo de Finanças</h3>
+      <h3 align="center">Aplicativo de Finanças</h3>
       <p align="justify">
         Aplicativo mobile de controle e organização financeira construído em <b>React Native</b> com persistência local em <b>SQLite</b> sob arquitetura <b>offline-first</b>. Conta com gestão de receitas e despesas, caixinhas de metas, lançamentos recorrentes e interface dark mode pensada para agilidade no uso diário.
       </p>
@@ -131,7 +116,22 @@
         <img src="https://img.shields.io/badge/Offline--First-0F172A?style=flat-square&logoColor=A855F7"/>
       </p>
       <p align="center">
-        <a href="https://github.com/Victorzanaroli/SEU-REPO-FINANCAS" target="_blank"><img src="https://img.shields.io/badge/📂_Acessar_Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Aplicativo de Finanças"/></a>
+        <a href="https://github.com/Victorzanaroli/Finance-Project" target="_blank"><img src="https://img.shields.io/badge/Acessar_Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Aplicativo de Finanças"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Chácara Recanto da Areia</h3>
+      <p align="justify">
+        Website comercial e portfólio digital desenvolvido para apresentação de um espaço de lazer e eventos. Projetado com foco em experiência do usuário, layout responsivo para dispositivos móveis, galeria visual de ambientes e canais diretos para contato e reservas.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Web_Design-9333EA?style=flat-square&logoColor=white"/>
+      </p>
+      <p align="center">
+        <a href="https://github.com/Victorzanaroli/Recanto-da-Areia-Website-Retreat-" target="_blank"><img src="https://img.shields.io/badge/Acessar_Reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Chácara Recanto da Areia"/></a>
       </p>
     </td>
   </tr>
@@ -139,7 +139,7 @@
 
 ---
 
-### 📊 Estatísticas no GitHub
+### Estatísticas no GitHub
 
 <div align="center">
   <img height="165em" src="https://streak-stats.demolab.com?user=Victorzanaroli&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
@@ -149,5 +149,5 @@
 ---
 
 <div align="center">
-  <sub>💼 Aberto a oportunidades de <b>Estágio em Desenvolvimento Full Stack / Análise de Dados / Sistemas de Informação</b> em Varginha-MG e região (ou remoto).</sub>
+  <sub>Aberto a oportunidades de <b>Estágio em Desenvolvimento Full Stack / Análise de Dados / Sistemas de Informação</b> em Varginha-MG e região (ou remoto).</sub>
 </div>
