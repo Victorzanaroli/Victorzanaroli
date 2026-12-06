@@ -15,7 +15,7 @@
   <br><br>
 
   <p align="center">
-    <b>Sistemas de Informação (7º Período)</b> &nbsp;•&nbsp; <code>UFCI-MG / antigo CEFET-MG</code>
+    🎓 <b>Sistemas de Informação (7º Período)</b> &nbsp;•&nbsp; <code>UFCI-MG / antigo CEFET-MG</code>
   </p>
 
   <p align="center">
@@ -34,16 +34,16 @@
 
 ---
 
-### Sobre Mim & Destaques Acadêmicos
+### 📌 Sobre Mim & Destaques Acadêmicos
 
-- **Formação:** 7º Período de Bacharelado em Sistemas de Informação na **UFCI-MG / antigo CEFET-MG (Campus Varginha)**.
-- **Ensino & Extensão:** Instrutor de **Python** para estudantes da educação básica no projeto de extensão *Trilhando o Caminho do Código*, atuando na preparação de aulas práticas, mentoria e desenvolvimento de aplicações em **Flet (Flutter com Python)**.
-- **Desenvolvimento Full Stack & Mobile:** Experiência no desenvolvimento front-end, back-end e mobile com **Python**, **TypeScript**, **React Native**, **HTML/CSS** e modelagem de bancos de dados (**PostgreSQL**, **SQL**, **SQLite**), alinhando código limpo a um bom design no **Figma**.
-- **Foco Atual:** Engenharia de Software Full Stack, **Análise de Dados & BI** (Python, R, SQL, Power BI e Excel) e infraestrutura em **Nuvem**.
+- 🎓 **Formação:** 7º Período de Bacharelado em Sistemas de Informação na **UFCI-MG / antigo CEFET-MG (Campus Varginha)**.
+- 📚 **Ensino & Extensão:** Instrutor de **Python** para estudantes da educação básica no projeto de extensão *Trilhando o Caminho do Código*, atuando na preparação de aulas práticas, mentoria e desenvolvimento de aplicações em **Flet (Flutter com Python)**.
+- 💻 **Desenvolvimento Full Stack & Mobile:** Experiência no desenvolvimento front-end, back-end e mobile com **Python**, **TypeScript**, **React Native**, **HTML/CSS** e modelagem de bancos de dados (**PostgreSQL**, **SQL**, **SQLite**), alinhando código limpo a um bom design no **Figma**.
+- 📊 **Foco Atual:** Engenharia de Software Full Stack, **Análise de Dados & BI** (Python, R, SQL, Power BI e Excel) e infraestrutura em **Nuvem**.
 
 ---
 
-### Stack Tecnológico & Ferramentas
+### ⚙️ Stack Tecnológico & Ferramentas
 
 <div align="center">
 
@@ -68,12 +68,12 @@
 
 ---
 
-### Projetos em Destaque
+### 💻 Projetos em Destaque
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Trilhando o Caminho do Código</h3>
+      <h3 align="center">🐍 Trilhando o Caminho do Código</h3>
       <p align="justify">
         Projeto de extensão universitária na <b>UFCI-MG / CEFET-MG</b> voltado à introdução à programação e lógica computacional com <b>Python</b> para estudantes da educação básica. Envolve preparação de aulas práticas, mentoria direta, desenvolvimento de aplicações em <b>Flet (Flutter com Python)</b> e o portal web do projeto.
       </p>
@@ -88,7 +88,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">RotaSync</h3>
+      <h3 align="center">🧭 RotaSync</h3>
       <p align="justify">
         Aplicativo mobile de logística e roteirização inteligente para operações de entregas urbanas desenvolvido em <b>React Native (Expo + TypeScript)</b>. Integra mapas interativos e ordenação otimizada de paradas via <b>OpenStreetMap & OSRM</b>, captura fotográfica de comprovantes e abertura direta no Google Maps ou Waze.
       </p>
@@ -105,7 +105,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Aplicativo de Finanças</h3>
+      <h3 align="center">💳 Aplicativo de Finanças</h3>
       <p align="justify">
         Aplicativo mobile de controle e organização financeira construído em <b>React Native</b> com persistência local em <b>SQLite</b> sob arquitetura <b>offline-first</b>. Conta com gestão de receitas e despesas, caixinhas de metas, lançamentos recorrentes e interface dark mode pensada para agilidade no uso diário.
       </p>
@@ -120,7 +120,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">Chácara Recanto da Areia</h3>
+      <h3 align="center">🌐 Chácara Recanto da Areia</h3>
       <p align="justify">
         Website comercial e portfólio digital desenvolvido para apresentação de um espaço de lazer e eventos. Projetado com foco em experiência do usuário, layout responsivo para dispositivos móveis, galeria visual de ambientes e canais diretos para contato e reservas.
       </p>
@@ -139,7 +139,7 @@
 
 ---
 
-### Estatísticas no GitHub
+### 📈 Estatísticas no GitHub
 
 <div align="center">
   <img height="165em" src="https://streak-stats.demolab.com?user=Victorzanaroli&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
@@ -149,5 +149,5 @@
 ---
 
 <div align="center">
-  <sub>Aberto a oportunidades de <b>Estágio em Desenvolvimento Full Stack / Análise de Dados / Sistemas de Informação</b> em Varginha-MG e região (ou remoto).</sub>
+  <sub>💼 Aberto a oportunidades de <b>Estágio em Desenvolvimento Full Stack / Análise de Dados / Sistemas de Informação</b> em Varginha-MG e região (ou remoto).</sub>
 </div>
